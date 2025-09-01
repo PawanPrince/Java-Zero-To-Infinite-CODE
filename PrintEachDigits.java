@@ -1,0 +1,12 @@
+package com.production;
+
+public class PrintEachDigits {
+    public static void main(String[] args) {
+        int n = 234567654;
+        while (n>0){
+        int digit = n%10;
+            System.out.println(digit);
+            n =n/10;
+        }
+    }
+}
